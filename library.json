@@ -48,7 +48,9 @@
         "2026-11-27-am-trialB",
         "2026-11-28-am-trialB",
         "2026-11-28-pm",
-        "2026-11-29-am-trialB"
+        "2026-11-29-am-trialB",
+        "2026-11-30-pm",
+        "2026-12-02-pm"
       ],
       "used_starts": {
         "2026-11-09-pm": 19,
@@ -66,7 +68,9 @@
         "2026-11-27-am-trialB": 27,
         "2026-11-28-am-trialB": 35,
         "2026-11-28-pm": 43,
-        "2026-11-29-am-trialB": 3
+        "2026-11-29-am-trialB": 3,
+        "2026-11-30-pm": 11,
+        "2026-12-02-pm": 27
       }
     },
     {
@@ -101,7 +105,8 @@
         "2026-11-27-pm",
         "2026-11-28-am-trialA",
         "2026-11-29-am-trialA",
-        "2026-11-29-pm"
+        "2026-11-29-pm",
+        "2026-12-01-pm"
       ],
       "used_starts": {
         "2026-11-05-pm": 0,
@@ -120,7 +125,8 @@
         "2026-11-27-pm": 20,
         "2026-11-28-am-trialA": 0,
         "2026-11-29-am-trialA": 30,
-        "2026-11-29-pm": 36
+        "2026-11-29-pm": 36,
+        "2026-12-01-pm": 10
       }
     },
     {
@@ -179,7 +185,8 @@
         "2026-11-21-am-trial",
         "2026-11-25-am",
         "2026-11-27-am-trialA",
-        "2026-11-29-am"
+        "2026-11-29-am",
+        "2026-12-01-am"
       ],
       "used_starts": {
         "2026-11-08-pm": 26,
@@ -188,7 +195,8 @@
         "2026-11-21-am-trial": 20,
         "2026-11-25-am": 10,
         "2026-11-27-am-trialA": 26,
-        "2026-11-29-am": 32
+        "2026-11-29-am": 32,
+        "2026-12-01-am": 20
       }
     },
     {
@@ -272,7 +280,8 @@
         "2026-11-20-am-trialB",
         "2026-11-22-am-trialB",
         "2026-11-26-am-trialA",
-        "2026-11-28-am"
+        "2026-11-28-am",
+        "2026-11-30-am"
       ],
       "used_starts": {
         "2026-11-15-am-trialA": 12,
@@ -280,7 +289,31 @@
         "2026-11-20-am-trialB": 20,
         "2026-11-22-am-trialB": 28,
         "2026-11-26-am-trialA": 36,
-        "2026-11-28-am": 12
+        "2026-11-28-am": 12,
+        "2026-11-30-am": 44
+      }
+    },
+    {
+      "file": "tracks/piano-cold-morning-walk-01.mp3",
+      "themes": [
+        "cold-morning-walk"
+      ],
+      "source": "vidIQ vidiq_generate_music, 2026-11-29",
+      "prompt": "Warm, hopeful acoustic piano with soft strings and a gentle steady pulse, slow tempo around 75 bpm, calm and encouraging mood, like an early evening walk on a cold winter day, instrumental",
+      "duration_s": 59.5,
+      "good_starts_s": [
+        0,
+        10,
+        20,
+        30,
+        40
+      ],
+      "notes": "no quiet intro; fuller/louder 25-45s; fades after ~48s",
+      "used_on": [
+        "2026-12-02-am"
+      ],
+      "used_starts": {
+        "2026-12-02-am": 10
       }
     }
   ]
