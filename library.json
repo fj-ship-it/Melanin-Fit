@@ -1,373 +1,393 @@
 {
- "about": "MFM theme music library. Royalty-free instrumentals made for @melaninfitmen. The Sunday/Wednesday build picks a track per post by theme before generating anything new.",
- "themes": {
-  "cookout-food-debate": "upbeat feel-good soul / hip hop with horns, ~90-100 bpm (fish fry, cookout, Be Honest food debates, family humor)",
-  "cold-morning-walk": "warm, slow acoustic piano + soft strings, ~75 bpm (walks, cold mornings, quiet discipline)",
-  "sleep-body-facts": "calm ambient lo-fi, soft keys, ~70 bpm (sleep, body/science facts, Do this / Your body does this)",
-  "family-holiday": "warm gospel-tinged soul, organ + claps, ~90 bpm (Thanksgiving, Sunday dinner, Your Son Is Watching, Dear Dad)",
-  "training-motivation": "steady motivational hip hop, punchy drums, ~95 bpm (lifting, Couch Dad Asks, workouts)"
- },
- "tracks": [
-  {
-   "file": "tracks/soul-upbeat-cookout-01.mp3",
-   "themes": [
-    "cookout-food-debate",
-    "training-motivation"
-   ],
-   "source": "vidIQ vidiq_generate_music, 2026-11-01",
-   "prompt": "uplifting soulful hip hop instrumental, warm soul sample feel, bright horns and piano, steady head-nod drums, 90 bpm, feel-good family cookout vibe",
-   "duration_s": 59.1,
-   "good_starts_s": [
-    3,
-    11,
-    19,
-    27,
-    35,
-    43
-   ],
-   "used_on": [
-    "2026-11-02-am",
-    "2026-11-02-pm",
-    "2026-11-03-am",
-    "2026-11-03-pm",
-    "2026-11-04-am",
-    "2026-11-04-pm",
-    "2026-11-07-pm",
-    "2026-11-09-pm",
-    "2026-11-11-am",
-    "2026-11-14-am-trialA",
-    "2026-11-14-am-trialB",
-    "2026-11-17-pm",
-    "2026-11-17-pm-trial",
-    "2026-11-18-am-trial",
-    "2026-11-19-pm-trial",
-    "2026-11-20-pm",
-    "2026-11-22-pm",
-    "2026-11-24-pm",
-    "2026-11-26-pm",
-    "2026-11-27-am-trialB",
-    "2026-11-28-am-trialB",
-    "2026-11-28-pm",
-    "2026-11-29-am-trialB",
-    "2026-11-30-pm",
-    "2026-12-02-pm",
-    "2026-12-05-pm",
-    "2026-12-03-am-trialA",
-    "2026-12-04-am-trialB",
-    "2026-12-05-am-trialB"
-   ],
-   "used_starts": {
-    "2026-11-09-pm": 19,
-    "2026-11-11-am": 35,
-    "2026-11-14-am-trialA": 3,
-    "2026-11-14-am-trialB": 27,
-    "2026-11-17-pm": 43,
-    "2026-11-17-pm-trial": 43,
-    "2026-11-18-am-trial": 11,
-    "2026-11-19-pm-trial": 19,
-    "2026-11-20-pm": 27,
-    "2026-11-22-pm": 35,
-    "2026-11-24-pm": 3,
-    "2026-11-26-pm": 19,
-    "2026-11-27-am-trialB": 27,
-    "2026-11-28-am-trialB": 35,
-    "2026-11-28-pm": 43,
-    "2026-11-29-am-trialB": 3,
-    "2026-11-30-pm": 11,
-    "2026-12-02-pm": 27,
-    "2026-12-05-pm": 35,
-    "2026-12-03-am-trialA": 19,
-    "2026-12-04-am-trialB": 3,
-    "2026-12-05-am-trialB": 43
-   }
+  "about": "MFM theme music library. Royalty-free instrumentals made for @melaninfitmen. The Sunday/Wednesday build picks a track per post by theme before generating anything new.",
+  "themes": {
+    "cookout-food-debate": "upbeat feel-good soul / hip hop with horns, ~90-100 bpm (fish fry, cookout, Be Honest food debates, family humor)",
+    "cold-morning-walk": "warm, slow acoustic piano + soft strings, ~75 bpm (walks, cold mornings, quiet discipline)",
+    "sleep-body-facts": "calm ambient lo-fi, soft keys, ~70 bpm (sleep, body/science facts, Do this / Your body does this)",
+    "family-holiday": "warm gospel-tinged soul, organ + claps, ~90 bpm (Thanksgiving, Sunday dinner, Your Son Is Watching, Dear Dad)",
+    "training-motivation": "steady motivational hip hop, punchy drums, ~95 bpm (lifting, Couch Dad Asks, workouts)"
   },
-  {
-   "file": "tracks/soulfunk-cookout-02.wav",
-   "themes": [
-    "cookout-food-debate"
-   ],
-   "source": "vidIQ vidiq_generate_music, 2026-11-04",
-   "prompt": "feel-good soul funk instrumental, playful and upbeat, bright horn section, Rhodes electric piano, warm bass guitar, crisp head-nod drums, 96 bpm, instrumental",
-   "duration_s": 56.6,
-   "good_starts_s": [
-    0,
-    10,
-    20,
-    30,
-    36
-   ],
-   "used_on": [
-    "2026-11-05-pm",
-    "2026-11-06-pm",
-    "2026-11-07-am",
-    "2026-11-09-am",
-    "2026-11-10-pm",
-    "2026-11-13-pm",
-    "2026-11-19-am-trial",
-    "2026-11-20-am-trial",
-    "2026-11-21-pm-trial",
-    "2026-11-22-am-trial",
-    "2026-11-23-pm",
-    "2026-11-25-pm",
-    "2026-11-26-am-trialB",
-    "2026-11-27-pm",
-    "2026-11-28-am-trialA",
-    "2026-11-29-am-trialA",
-    "2026-11-29-pm",
-    "2026-12-01-pm",
-    "2026-12-04-pm",
-    "2026-12-06-pm",
-    "2026-12-03-pm",
-    "2026-12-03-am-trialB",
-    "2026-12-05-am-trialA",
-    "2026-12-06-am-trialB"
-   ],
-   "used_starts": {
-    "2026-11-05-pm": 0,
-    "2026-11-06-pm": 20,
-    "2026-11-07-am": 30,
-    "2026-11-09-am": 10,
-    "2026-11-10-pm": 36,
-    "2026-11-13-pm": 0,
-    "2026-11-19-am-trial": 10,
-    "2026-11-20-am-trial": 30,
-    "2026-11-21-pm-trial": 36,
-    "2026-11-22-am-trial": 20,
-    "2026-11-23-pm": 0,
-    "2026-11-25-pm": 30,
-    "2026-11-26-am-trialB": 10,
-    "2026-11-27-pm": 20,
-    "2026-11-28-am-trialA": 0,
-    "2026-11-29-am-trialA": 30,
-    "2026-11-29-pm": 36,
-    "2026-12-01-pm": 10,
-    "2026-12-04-pm": 20,
-    "2026-12-06-pm": 0,
-    "2026-12-03-pm": 10,
-    "2026-12-03-am-trialB": 30,
-    "2026-12-05-am-trialA": 10,
-    "2026-12-06-am-trialB": 36
-   }
-  },
-  {
-   "file": "tracks/hiphop-training-01.wav",
-   "themes": [
-    "training-motivation"
-   ],
-   "source": "vidIQ vidiq_generate_music, 2026-11-04",
-   "prompt": "steady motivational hip hop instrumental, confident and focused, punchy drums, deep bass, bright piano chords, light strings, 94 bpm, instrumental",
-   "duration_s": 60.6,
-   "good_starts_s": [
-    10,
-    15,
-    40,
-    44
-   ],
-   "notes": "quiet intro 0-9s; dip at 30-37s",
-   "used_on": [
-    "2026-11-05-am",
-    "2026-11-06-am",
-    "2026-11-08-am",
-    "2026-11-15-pm",
-    "2026-11-16-T1",
-    "2026-11-17-T3",
-    "2026-11-27-am"
-   ],
-   "used_starts": {
-    "2026-11-05-am": 10,
-    "2026-11-06-am": 15,
-    "2026-11-08-am": 40,
-    "2026-11-15-pm": 44,
-    "2026-11-16-T1": 15,
-    "2026-11-17-T3": 40,
-    "2026-11-27-am": 44
-   }
-  },
-  {
-   "file": "tracks/gospel-family-01.wav",
-   "themes": [
-    "family-holiday"
-   ],
-   "source": "vidIQ vidiq_generate_music, 2026-11-04",
-   "prompt": "warm gospel soul instrumental, uplifting family gathering feel, Hammond organ, piano, hand claps, soft bass, gentle drums, 88 bpm, instrumental",
-   "duration_s": 58.9,
-   "good_starts_s": [
-    10,
-    20,
-    26,
-    32
-   ],
-   "notes": "builds from soft intro; full from ~10s; fades after 48s",
-   "used_on": [
-    "2026-11-08-pm",
-    "2026-11-11-pm",
-    "2026-11-15-am-trialB",
-    "2026-11-21-am-trial",
-    "2026-11-25-am",
-    "2026-11-27-am-trialA",
-    "2026-11-29-am",
-    "2026-12-01-am",
-    "2026-12-03-am",
-    "2026-12-06-am-trialA"
-   ],
-   "used_starts": {
-    "2026-11-08-pm": 26,
-    "2026-11-11-pm": 10,
-    "2026-11-15-am-trialB": 20,
-    "2026-11-21-am-trial": 20,
-    "2026-11-25-am": 10,
-    "2026-11-27-am-trialA": 26,
-    "2026-11-29-am": 32,
-    "2026-12-01-am": 20,
-    "2026-12-03-am": 10,
-    "2026-12-06-am-trialA": 20
-   }
-  },
-  {
-   "file": "tracks/lofi-sleep-body-01.wav",
-   "themes": [
-    "sleep-body-facts"
-   ],
-   "source": "vidIQ vidiq_generate_music, 2026-11-08",
-   "prompt": "calm lo-fi hip hop instrumental, soft piano and warm Rhodes keys, gentle drums, mellow bass, relaxed and curious mood, 80 bpm, instrumental",
-   "duration_s": 58.3,
-   "good_starts_s": [
-    11,
-    20,
-    26,
-    32
-   ],
-   "notes": "soft intro 0-10s; full from ~11s; short dips ~44-45s and ~49s",
-   "used_on": [
-    "2026-11-10-am",
-    "2026-11-12-am-trialB",
-    "2026-11-13-am-trialA",
-    "2026-11-18-T4",
-    "2026-11-16-pm-trial-spare"
-   ],
-   "used_starts": {
-    "2026-11-10-am": 11,
-    "2026-11-12-am-trialB": 20,
-    "2026-11-13-am-trialA": 26,
-    "2026-11-18-T4": 32,
-    "2026-11-16-pm-trial-spare": 20
-   }
-  },
-  {
-   "file": "tracks/lofi-sleep-body-02.mp3",
-   "themes": [
-    "sleep-body-facts"
-   ],
-   "source": "Higgsfield elevenlabs_music_v2_5, 2026-11-11 (vidIQ blocked the lo-fi prompt)",
-   "prompt": "Calm ambient lo-fi instrumental, warm and reflective, soft electric piano chords, mellow bass, gentle laid-back drums, 72 bpm (force_instrumental)",
-   "duration_s": 60.0,
-   "good_starts_s": [
-    12,
-    20,
-    28,
-    36,
-    44
-   ],
-   "notes": "quiet intro 0-11s; full from ~12s; ends ~55s",
-   "used_on": [
-    "2026-11-12-am-trialA",
-    "2026-11-13-am-trialB",
-    "2026-11-16-am-trial",
-    "2026-11-17-am-trial-spare",
-    "2026-12-06-am"
-   ],
-   "used_starts": {
-    "2026-11-12-am-trialA": 12,
-    "2026-11-13-am-trialB": 28,
-    "2026-11-16-am-trial": 36,
-    "2026-11-17-am-trial-spare": 20,
-    "2026-12-06-am": 20
-   }
-  },
-  {
-   "file": "tracks/gospel-family-02.wav",
-   "themes": [
-    "family-holiday"
-   ],
-   "source": "vidIQ vidiq_generate_music, 2026-11-11",
-   "prompt": "Warm gospel-tinged soul, joyful Sunday family dinner feeling, Hammond organ, hand claps, bass guitar, soft piano, steady groove around 90 bpm, instrumental",
-   "duration_s": 62.5,
-   "good_starts_s": [
-    12,
-    20,
-    28,
-    36,
-    44
-   ],
-   "notes": "softer intro 0-11s; full from ~12s; fades after ~55s",
-   "used_on": [
-    "2026-11-15-am-trialA",
-    "2026-11-18-pm-trial-spare",
-    "2026-11-20-am-trialB",
-    "2026-11-22-am-trialB",
-    "2026-11-26-am-trialA",
-    "2026-11-28-am",
-    "2026-11-30-am",
-    "2026-12-04-am",
-    "2026-12-04-am-trialA"
-   ],
-   "used_starts": {
-    "2026-11-15-am-trialA": 12,
-    "2026-11-18-pm-trial-spare": 28,
-    "2026-11-20-am-trialB": 20,
-    "2026-11-22-am-trialB": 28,
-    "2026-11-26-am-trialA": 36,
-    "2026-11-28-am": 12,
-    "2026-11-30-am": 44,
-    "2026-12-04-am": 28,
-    "2026-12-04-am-trialA": 36
-   }
-  },
-  {
-   "file": "tracks/piano-cold-morning-walk-01.mp3",
-   "themes": [
-    "cold-morning-walk"
-   ],
-   "source": "vidIQ vidiq_generate_music, 2026-11-29",
-   "prompt": "Warm, hopeful acoustic piano with soft strings and a gentle steady pulse, slow tempo around 75 bpm, calm and encouraging mood, like an early evening walk on a cold winter day, instrumental",
-   "duration_s": 59.5,
-   "good_starts_s": [
-    0,
-    10,
-    20,
-    30,
-    40
-   ],
-   "notes": "no quiet intro; fuller/louder 25-45s; fades after ~48s",
-   "used_on": [
-    "2026-12-02-am"
-   ],
-   "used_starts": {
-    "2026-12-02-am": 10
-   }
-  },
-  {
-   "file": "tracks/piano-cold-morning-walk-02.mp3",
-   "themes": [
-    "cold-morning-walk"
-   ],
-   "source": "vidIQ vidiq_generate_music, 2026-12-02",
-   "prompt": "warm acoustic piano instrumental with soft strings and gentle acoustic guitar, hopeful and calm winter morning feel, light brushed percussion entering after the intro, 76 bpm, instrumental",
-   "duration_s": 59.2,
-   "good_starts_s": [
-    0,
-    10,
-    20,
-    30,
-    38
-   ],
-   "notes": "builds steadily; fullest 25-45s; fades out after ~50s",
-   "used_on": [
-    "2026-12-05-am"
-   ],
-   "used_starts": {
-    "2026-12-05-am": 12
-   }
-  }
- ]
+  "tracks": [
+    {
+      "file": "tracks/soul-upbeat-cookout-01.mp3",
+      "themes": [
+        "cookout-food-debate",
+        "training-motivation"
+      ],
+      "source": "vidIQ vidiq_generate_music, 2026-11-01",
+      "prompt": "uplifting soulful hip hop instrumental, warm soul sample feel, bright horns and piano, steady head-nod drums, 90 bpm, feel-good family cookout vibe",
+      "duration_s": 59.1,
+      "good_starts_s": [
+        3,
+        11,
+        19,
+        27,
+        35,
+        43
+      ],
+      "used_on": [
+        "2026-11-02-am",
+        "2026-11-02-pm",
+        "2026-11-03-am",
+        "2026-11-03-pm",
+        "2026-11-04-am",
+        "2026-11-04-pm",
+        "2026-11-07-pm",
+        "2026-11-09-pm",
+        "2026-11-11-am",
+        "2026-11-14-am-trialA",
+        "2026-11-14-am-trialB",
+        "2026-11-17-pm",
+        "2026-11-17-pm-trial",
+        "2026-11-18-am-trial",
+        "2026-11-19-pm-trial",
+        "2026-11-20-pm",
+        "2026-11-22-pm",
+        "2026-11-24-pm",
+        "2026-11-26-pm",
+        "2026-11-27-am-trialB",
+        "2026-11-28-am-trialB",
+        "2026-11-28-pm",
+        "2026-11-29-am-trialB",
+        "2026-11-30-pm",
+        "2026-12-02-pm",
+        "2026-12-05-pm",
+        "2026-12-03-am-trialA",
+        "2026-12-04-am-trialB",
+        "2026-12-05-am-trialB",
+        "2026-12-07-am",
+        "2026-12-07-am-trialB",
+        "2026-12-08-am-trialA",
+        "2026-12-09-am-trialB"
+      ],
+      "used_starts": {
+        "2026-11-09-pm": 19,
+        "2026-11-11-am": 35,
+        "2026-11-14-am-trialA": 3,
+        "2026-11-14-am-trialB": 27,
+        "2026-11-17-pm": 43,
+        "2026-11-17-pm-trial": 43,
+        "2026-11-18-am-trial": 11,
+        "2026-11-19-pm-trial": 19,
+        "2026-11-20-pm": 27,
+        "2026-11-22-pm": 35,
+        "2026-11-24-pm": 3,
+        "2026-11-26-pm": 19,
+        "2026-11-27-am-trialB": 27,
+        "2026-11-28-am-trialB": 35,
+        "2026-11-28-pm": 43,
+        "2026-11-29-am-trialB": 3,
+        "2026-11-30-pm": 11,
+        "2026-12-02-pm": 27,
+        "2026-12-05-pm": 35,
+        "2026-12-03-am-trialA": 19,
+        "2026-12-04-am-trialB": 3,
+        "2026-12-05-am-trialB": 43,
+        "2026-12-07-am": 19,
+        "2026-12-07-am-trialB": 43,
+        "2026-12-08-am-trialA": 3,
+        "2026-12-09-am-trialB": 27
+      }
+    },
+    {
+      "file": "tracks/soulfunk-cookout-02.wav",
+      "themes": [
+        "cookout-food-debate"
+      ],
+      "source": "vidIQ vidiq_generate_music, 2026-11-04",
+      "prompt": "feel-good soul funk instrumental, playful and upbeat, bright horn section, Rhodes electric piano, warm bass guitar, crisp head-nod drums, 96 bpm, instrumental",
+      "duration_s": 56.6,
+      "good_starts_s": [
+        0,
+        10,
+        20,
+        30,
+        36
+      ],
+      "used_on": [
+        "2026-11-05-pm",
+        "2026-11-06-pm",
+        "2026-11-07-am",
+        "2026-11-09-am",
+        "2026-11-10-pm",
+        "2026-11-13-pm",
+        "2026-11-19-am-trial",
+        "2026-11-20-am-trial",
+        "2026-11-21-pm-trial",
+        "2026-11-22-am-trial",
+        "2026-11-23-pm",
+        "2026-11-25-pm",
+        "2026-11-26-am-trialB",
+        "2026-11-27-pm",
+        "2026-11-28-am-trialA",
+        "2026-11-29-am-trialA",
+        "2026-11-29-pm",
+        "2026-12-01-pm",
+        "2026-12-04-pm",
+        "2026-12-06-pm",
+        "2026-12-03-pm",
+        "2026-12-03-am-trialB",
+        "2026-12-05-am-trialA",
+        "2026-12-06-am-trialB",
+        "2026-12-08-am",
+        "2026-12-07-am-trialA",
+        "2026-12-09-am-trialA"
+      ],
+      "used_starts": {
+        "2026-11-05-pm": 0,
+        "2026-11-06-pm": 20,
+        "2026-11-07-am": 30,
+        "2026-11-09-am": 10,
+        "2026-11-10-pm": 36,
+        "2026-11-13-pm": 0,
+        "2026-11-19-am-trial": 10,
+        "2026-11-20-am-trial": 30,
+        "2026-11-21-pm-trial": 36,
+        "2026-11-22-am-trial": 20,
+        "2026-11-23-pm": 0,
+        "2026-11-25-pm": 30,
+        "2026-11-26-am-trialB": 10,
+        "2026-11-27-pm": 20,
+        "2026-11-28-am-trialA": 0,
+        "2026-11-29-am-trialA": 30,
+        "2026-11-29-pm": 36,
+        "2026-12-01-pm": 10,
+        "2026-12-04-pm": 20,
+        "2026-12-06-pm": 0,
+        "2026-12-03-pm": 10,
+        "2026-12-03-am-trialB": 30,
+        "2026-12-05-am-trialA": 10,
+        "2026-12-06-am-trialB": 36,
+        "2026-12-08-am": 36,
+        "2026-12-07-am-trialA": 10,
+        "2026-12-09-am-trialA": 30
+      }
+    },
+    {
+      "file": "tracks/hiphop-training-01.wav",
+      "themes": [
+        "training-motivation"
+      ],
+      "source": "vidIQ vidiq_generate_music, 2026-11-04",
+      "prompt": "steady motivational hip hop instrumental, confident and focused, punchy drums, deep bass, bright piano chords, light strings, 94 bpm, instrumental",
+      "duration_s": 60.6,
+      "good_starts_s": [
+        10,
+        15,
+        40,
+        44
+      ],
+      "notes": "quiet intro 0-9s; dip at 30-37s",
+      "used_on": [
+        "2026-11-05-am",
+        "2026-11-06-am",
+        "2026-11-08-am",
+        "2026-11-15-pm",
+        "2026-11-16-T1",
+        "2026-11-17-T3",
+        "2026-11-27-am"
+      ],
+      "used_starts": {
+        "2026-11-05-am": 10,
+        "2026-11-06-am": 15,
+        "2026-11-08-am": 40,
+        "2026-11-15-pm": 44,
+        "2026-11-16-T1": 15,
+        "2026-11-17-T3": 40,
+        "2026-11-27-am": 44
+      }
+    },
+    {
+      "file": "tracks/gospel-family-01.wav",
+      "themes": [
+        "family-holiday"
+      ],
+      "source": "vidIQ vidiq_generate_music, 2026-11-04",
+      "prompt": "warm gospel soul instrumental, uplifting family gathering feel, Hammond organ, piano, hand claps, soft bass, gentle drums, 88 bpm, instrumental",
+      "duration_s": 58.9,
+      "good_starts_s": [
+        10,
+        20,
+        26,
+        32
+      ],
+      "notes": "builds from soft intro; full from ~10s; fades after 48s",
+      "used_on": [
+        "2026-11-08-pm",
+        "2026-11-11-pm",
+        "2026-11-15-am-trialB",
+        "2026-11-21-am-trial",
+        "2026-11-25-am",
+        "2026-11-27-am-trialA",
+        "2026-11-29-am",
+        "2026-12-01-am",
+        "2026-12-03-am",
+        "2026-12-06-am-trialA",
+        "2026-12-09-am"
+      ],
+      "used_starts": {
+        "2026-11-08-pm": 26,
+        "2026-11-11-pm": 10,
+        "2026-11-15-am-trialB": 20,
+        "2026-11-21-am-trial": 20,
+        "2026-11-25-am": 10,
+        "2026-11-27-am-trialA": 26,
+        "2026-11-29-am": 32,
+        "2026-12-01-am": 20,
+        "2026-12-03-am": 10,
+        "2026-12-06-am-trialA": 20,
+        "2026-12-09-am": 26
+      }
+    },
+    {
+      "file": "tracks/lofi-sleep-body-01.wav",
+      "themes": [
+        "sleep-body-facts"
+      ],
+      "source": "vidIQ vidiq_generate_music, 2026-11-08",
+      "prompt": "calm lo-fi hip hop instrumental, soft piano and warm Rhodes keys, gentle drums, mellow bass, relaxed and curious mood, 80 bpm, instrumental",
+      "duration_s": 58.3,
+      "good_starts_s": [
+        11,
+        20,
+        26,
+        32
+      ],
+      "notes": "soft intro 0-10s; full from ~11s; short dips ~44-45s and ~49s",
+      "used_on": [
+        "2026-11-10-am",
+        "2026-11-12-am-trialB",
+        "2026-11-13-am-trialA",
+        "2026-11-18-T4",
+        "2026-11-16-pm-trial-spare"
+      ],
+      "used_starts": {
+        "2026-11-10-am": 11,
+        "2026-11-12-am-trialB": 20,
+        "2026-11-13-am-trialA": 26,
+        "2026-11-18-T4": 32,
+        "2026-11-16-pm-trial-spare": 20
+      }
+    },
+    {
+      "file": "tracks/lofi-sleep-body-02.mp3",
+      "themes": [
+        "sleep-body-facts"
+      ],
+      "source": "Higgsfield elevenlabs_music_v2_5, 2026-11-11 (vidIQ blocked the lo-fi prompt)",
+      "prompt": "Calm ambient lo-fi instrumental, warm and reflective, soft electric piano chords, mellow bass, gentle laid-back drums, 72 bpm (force_instrumental)",
+      "duration_s": 60.0,
+      "good_starts_s": [
+        12,
+        20,
+        28,
+        36,
+        44
+      ],
+      "notes": "quiet intro 0-11s; full from ~12s; ends ~55s",
+      "used_on": [
+        "2026-11-12-am-trialA",
+        "2026-11-13-am-trialB",
+        "2026-11-16-am-trial",
+        "2026-11-17-am-trial-spare",
+        "2026-12-06-am"
+      ],
+      "used_starts": {
+        "2026-11-12-am-trialA": 12,
+        "2026-11-13-am-trialB": 28,
+        "2026-11-16-am-trial": 36,
+        "2026-11-17-am-trial-spare": 20,
+        "2026-12-06-am": 20
+      }
+    },
+    {
+      "file": "tracks/gospel-family-02.wav",
+      "themes": [
+        "family-holiday"
+      ],
+      "source": "vidIQ vidiq_generate_music, 2026-11-11",
+      "prompt": "Warm gospel-tinged soul, joyful Sunday family dinner feeling, Hammond organ, hand claps, bass guitar, soft piano, steady groove around 90 bpm, instrumental",
+      "duration_s": 62.5,
+      "good_starts_s": [
+        12,
+        20,
+        28,
+        36,
+        44
+      ],
+      "notes": "softer intro 0-11s; full from ~12s; fades after ~55s",
+      "used_on": [
+        "2026-11-15-am-trialA",
+        "2026-11-18-pm-trial-spare",
+        "2026-11-20-am-trialB",
+        "2026-11-22-am-trialB",
+        "2026-11-26-am-trialA",
+        "2026-11-28-am",
+        "2026-11-30-am",
+        "2026-12-04-am",
+        "2026-12-04-am-trialA",
+        "2026-12-07-pm",
+        "2026-12-08-am-trialB"
+      ],
+      "used_starts": {
+        "2026-11-15-am-trialA": 12,
+        "2026-11-18-pm-trial-spare": 28,
+        "2026-11-20-am-trialB": 20,
+        "2026-11-22-am-trialB": 28,
+        "2026-11-26-am-trialA": 36,
+        "2026-11-28-am": 12,
+        "2026-11-30-am": 44,
+        "2026-12-04-am": 28,
+        "2026-12-04-am-trialA": 36,
+        "2026-12-07-pm": 12,
+        "2026-12-08-am-trialB": 36
+      }
+    },
+    {
+      "file": "tracks/piano-cold-morning-walk-01.mp3",
+      "themes": [
+        "cold-morning-walk"
+      ],
+      "source": "vidIQ vidiq_generate_music, 2026-11-29",
+      "prompt": "Warm, hopeful acoustic piano with soft strings and a gentle steady pulse, slow tempo around 75 bpm, calm and encouraging mood, like an early evening walk on a cold winter day, instrumental",
+      "duration_s": 59.5,
+      "good_starts_s": [
+        0,
+        10,
+        20,
+        30,
+        40
+      ],
+      "notes": "no quiet intro; fuller/louder 25-45s; fades after ~48s",
+      "used_on": [
+        "2026-12-02-am"
+      ],
+      "used_starts": {
+        "2026-12-02-am": 10
+      }
+    },
+    {
+      "file": "tracks/piano-cold-morning-walk-02.mp3",
+      "themes": [
+        "cold-morning-walk"
+      ],
+      "source": "vidIQ vidiq_generate_music, 2026-12-02",
+      "prompt": "warm acoustic piano instrumental with soft strings and gentle acoustic guitar, hopeful and calm winter morning feel, light brushed percussion entering after the intro, 76 bpm, instrumental",
+      "duration_s": 59.2,
+      "good_starts_s": [
+        0,
+        10,
+        20,
+        30,
+        38
+      ],
+      "notes": "builds steadily; fullest 25-45s; fades out after ~50s",
+      "used_on": [
+        "2026-12-05-am"
+      ],
+      "used_starts": {
+        "2026-12-05-am": 12
+      }
+    }
+  ]
 }
